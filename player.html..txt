@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preview Player Neon</title>
+<style>
+    :root {
+        --pink: #ff00ff;
+        --blue: #00eaff;
+        --bg: #0a0a0a;
+    }
+
+    body {
+        background: var(--bg);
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        color: #fff;
+        overflow: hidden;
+    }
+
+    .player-box {
+        width: 350px;
+        padding: 30px;
+        border-radius: 20px;
+        background: rgba(0, 0, 0, 0.6);
+        border: 2px solid var(--pink);
+        box-shadow:
+            0 0 15px var(--pink),
+            0 0 40px var(--blue),
+            inset 0 0 20px rgba(255, 0, 255, 0.4);
+        backdrop-filter: blur(4px);
+        text-align: center;
+        transition: 0.3s ease;
+    }
+
+    .title {
+        font-size: 1.8em;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+        text-shadow: 
+            0 0 10px var(--pink),
+            0 0 25px var(--blue);
+    }
+
+    .btn-play {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: var(--blue);
+        font-size: 2.8em;
+        font-weight: bold;
+        color: #000;
+        cursor: pointer;
+        outline: none;
+        transition: 0.2s;
+        box-shadow:
+            0 0 25px var(--blue),
+            0 0 50px var(--pink);
+    }
+
+    .btn-play:hover {
+        background: #fff;
+        transform: scale(1.1);
+        box-shadow:
+            0 0 35px var(--pink),
+            0 0 75px var(--blue);
+    }
+
+    .info-area {
+        margin-top: 25px;
+        padding: 15px;
+        border-top: 1px dashed var(--pink);
+        border-bottom: 1px dashed var(--pink);
+    }
+
+    .line {
+        padding: 6px 0;
+        font-size: 1em;
+        text-shadow: 0 0 5px var(--blue);
+    }
+
+    .label {
+        font-weight: bold;
+        color: var(--pink);
+    }
+</style>
+</head>
+<body>
+<div class="player-box">
+    <div class="title">Radio Hits Brasil</div>
+    <button class="btn-play">▶</button>
+    <div class="info-area">
+        <div class="line"><span class="label">Música:</span> Carregando...</div>
+        <div class="line"><span class="label">DJ:</span> Live</div>
+        <div class="line"><span class="label">Ouvintes:</span> 0</div>
+    </div>
+</div>
+</body>
+</html>
